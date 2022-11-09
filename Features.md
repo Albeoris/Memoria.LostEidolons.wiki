@@ -1,0 +1,2 @@
+- You can increase game speed (Default Key: F1).
+- You can [colorize preferred gifts in the camp dialogues](https://github.com/Albeoris/Memoria.LostEidolons/wiki/Features-Camp.Activities.Gifts.cfg) (Enabled by default)
